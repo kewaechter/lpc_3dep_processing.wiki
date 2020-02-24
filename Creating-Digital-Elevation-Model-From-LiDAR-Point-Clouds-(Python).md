@@ -9,7 +9,10 @@
 - Explore the different LPC tiles in your AOI. Toggle footprints on and off. 
 - Download tiles:  
     - Manual method:
-        - 2 options: click _Download LAS_ or _Download LAZ_ on each tile you want to download ; follow the steps to download and use [uGet](https://viewer.nationalmap.gov/uget-instructions/index.html) (not recommended)  
+        - 2 options: 
+            - click _**Download LAS**_ or _Download LAZ_ on each tile you want to download
+                - LAS files are the uncompressed LPC files. They consist of rows of *x*, *y*, *z*, *class* data. LAZ files are the compressed LPC files. Unless you're avoiding performance problems, download the LAS to save yourself a step.  
+            - follow the steps to download and use [uGet](https://viewer.nationalmap.gov/uget-instructions/index.html) (not recommended)  
     - Batch method:
         - In the _Available Products_ page, click _Save as CSV_.  
         - Open the csv, select and copy all in column _downloadURL_.  
@@ -19,6 +22,12 @@
     - Find out spatial reference information. Note the projection, datum, units.  
 - Move the files into a working directory that you own.  
 
+# (optional) Extract LAZ Files Into LAS Files  
+
+# Download WhiteboxTools  
+- To create raster files from LPC data, let's use WhiteboxTools, a free and open source Python package released by Dr. John Lindsay (University of Guelph).  
+- Visit [https://jblindsay.github.io/ghrg/WhiteboxTools/download.html](https://jblindsay.github.io/ghrg/WhiteboxTools/download.html) to download for your operating system.  
+- Unzip the folder and save it in a directory that you can find again.  
 
 ## Windows  
 
