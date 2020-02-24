@@ -29,6 +29,71 @@
 - Visit [https://jblindsay.github.io/ghrg/WhiteboxTools/download.html](https://jblindsay.github.io/ghrg/WhiteboxTools/download.html) to download for your operating system.  
 - Unzip the folder and save it in a directory that you can find again.  
 
+# Install Python  
+- Visit [python.org](https://www.python.org/downloads/) and download Python for your operating system.  
+    - Recommend installing the second-newest release. There's generally more compatibility to newest-1 or -2 versions for most packages.  
+- Install Python.  
+
+# Create Raster Files from LPCs   
+- Start a Python session:  
+    - Open a terminal window: 
+        - Windows: _Start_, _All Programs_, _Accessories_, _Command Prompt_   
+    - In terminal, type `python3`.  
+- In your Python session, import necessary packages.  
+```
+import os, sys, time
+sys.path.append('<directory where the Whitebox Tools folder is located, not the WBT folder itself>')
+import WBT
+from WBT.whitebox_tools import WhiteboxTools
+wbt = WhiteboxTools()
+``` 
+- Set path variables.  
+```
+inputpath = <directory where your LAS files are stored> # end string with a '/'
+outputpath = <directory where you want your raster files to be created> # end string with a '/'
+```
+- Create a simple loop to iterate through creating raster files.  
+    - This example uses Inverse Distance Weighting as the interpolation method. Read about [the function in the WBT manual](https://jblindsay.github.io/wbt_book/available_tools/lidar_tools.html#LidarIdwInterpolation).  
+        - What are the different arguments? How do you determine what to input?  
+```
+for file in os.listdir(inputpath):  
+    start = time.time()
+    # make sure you're only operating with LAS files  
+    if file.endswith('.las'):
+        # create a substring from the file name to use in creating the output file name  
+        mainname = file.split('.')[0] 
+        # create a string with the full input file path  
+        inputfilepath = f'{inputpath}{file}  
+        # create a string with the full output file path  
+        outputfilepath = f'{outputpath}{mainname}.tif'  
+        # use WBT IDW function to create/save a DEM from the LAS file. 
+        wbt.lidar_idw_interpolation(
+            i=filepath,  
+            output=outputfilepath,  
+            parameter="elevation",  
+            returns="last",  
+            resolution=1.0,  
+            weight=1.0,  
+            radius=2.7)  
+        # use WBT to create point density raster  
+        wbt.lidar_point_density(  
+            i=inputfilepath,  
+            output=f'{outputpath}{mainname}_pd.tif',  
+            returns="all",  
+            resolution=1.0,  
+            radius=2.7)  
+        # use WBT to correct gaps within the interpolated DEM  
+        wbt.fill_missing_data(
+            i=outputfilepath,  
+            output=f'{outputpath}{mainname}_gapless.tif',  
+            filter=11)  
+    end = time.time()
+    print(mainname, "PROCESSED:", end-start, "seconds")  
+```  
+
+
+
+
 ## Windows  
 
 
