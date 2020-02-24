@@ -90,14 +90,7 @@ for file in os.listdir(inputpath):
     end = time.time()
     print(mainname, "PROCESSED:", end-start, "seconds")  
 ```  
-
-
-
-
-## Windows  
-
-
-## Mac/Linux  
-
-
-##
+# Check Your Work!  
+- If the previous steps were successful, you've created DEMs using LiDAR point clouds!  
+- Open up the interpolated, gapless, and point density files in your favorite GIS viewer program. Are there any problems?  
+    - Don't forget to define your spatial reference. Look up the EPSG or ESRI code for the spatial reference that was used for your data at [epsg.io](https://epsg.io/).  
