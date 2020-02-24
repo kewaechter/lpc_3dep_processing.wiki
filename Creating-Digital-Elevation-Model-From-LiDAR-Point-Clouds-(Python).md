@@ -23,6 +23,22 @@
 - Move the files into a working directory that you own.  
 
 # (optional) Extract LAZ Files Into LAS Files  
+- Visit [https://rapidlasso.com/lastools/download/](https://rapidlasso.com/lastools/download/) to download LAStools.  
+    - LAStools is a licensed software suite for processing and analyzing LiDAR data. Some utilities, such as the one we're using (_laszip_), are free to use.  
+- LAStools runs on Windows.  
+    - For Mac/Linux users, you have a few options. You can create a Docker container (better for production) or you can use a Windows emulator (easiest for manual runs).  
+        - I use [Wine](https://www.winehq.org/).  
+- From the terminal/Wine terminal, create a simple loop to run through LAZ files. This will extract the LAS files from the LAZ files within the same directory.   
+```
+lastoolspath=.../LAStools/bin
+cd $lastoolspath
+
+lasfilespath=.../*
+for file in $lasfilespath
+    do wine laszip -i $file
+    echo "Processed $file"
+    done
+``` 
 
 # Download WhiteboxTools  
 - To create raster files from LPC data, let's use WhiteboxTools, a free and open source Python package released by Dr. John Lindsay (University of Guelph).  
@@ -81,7 +97,7 @@ for file in os.listdir(inputpath):
             output=f'{outputpath}{mainname}_pd.tif',  
             returns="all",  
             resolution=1.0,  
-            radius=2.7)  
+            radius=1.0) # only interested in within cell points  
         # use WBT to correct gaps within the interpolated DEM  
         wbt.fill_missing_data(
             i=outputfilepath,  
