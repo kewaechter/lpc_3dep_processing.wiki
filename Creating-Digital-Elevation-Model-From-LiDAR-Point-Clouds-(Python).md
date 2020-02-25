@@ -108,5 +108,7 @@ for file in os.listdir(inputpath):
 ```  
 # Check Your Work!  
 - If the previous steps were successful, you've created DEMs using LiDAR point clouds!  
-- Open up the interpolated, gapless, and point density files in your favorite GIS viewer program. Are there any problems?  
-    - Don't forget to define your spatial reference. Look up the EPSG or ESRI code for the spatial reference that was used for your data at [epsg.io](https://epsg.io/).  
+- Open up the interpolated, gapless, and point density files in your favorite GIS viewer program.  
+    - Don't have a GIS viewer installed? Try [the most recent stable version of QGIS](https://www.qgis.org/en/site/forusers/download).  
+    - Are there any problems?  
+        - Don't forget to define your spatial reference. Look up the EPSG or ESRI code for the spatial reference that was used for your data at [epsg.io](https://epsg.io/).  
