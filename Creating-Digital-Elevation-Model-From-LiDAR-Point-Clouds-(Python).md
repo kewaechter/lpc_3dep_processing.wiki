@@ -10,9 +10,9 @@
 - Download tiles:  
     - Manual method:
         - 2 options: 
-            - click _**Download LAS**_ or _Download LAZ_ on each tile you want to download
-                - LAS files are the uncompressed LPC files. They consist of rows of *x*, *y*, *z*, *class* data. LAZ files are the compressed LPC files. Unless you're avoiding performance problems, download the LAS to save yourself a step.  
-            - follow the steps to download and use [uGet](https://viewer.nationalmap.gov/uget-instructions/index.html) (not recommended)  
+            - Click _**Download LAS**_ or _Download LAZ_ on each tile you want to download.
+                - LAS files are the uncompressed LPC files. They consist of rows of **x**, **y**, **z**, **intensity**, **classification**. LAZ files are the compressed LPC files. Unless you're avoiding performance problems, download the LAS to save yourself a step.  
+            - Follow the steps to download and use [uGet](https://viewer.nationalmap.gov/uget-instructions/index.html) (not recommended).  
     - Batch method:
         - In the _Available Products_ page, click _Save as CSV_.  
         - Open the csv, select and copy all in column _downloadURL_.  
