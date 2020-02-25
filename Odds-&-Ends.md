@@ -2,4 +2,4 @@ This wiki has been assembled by Katy Waechter. Katy currently works for [the Nat
 
 This wiki is intended to share steps for using free and/or free & open source software to process publicly available LiDAR data. Updates will be made periodically. This wiki is not exhaustive. Readers are encouraged to explore linked source materials to learn more. No warranties are given on the provided code: it's a guide.   
 
-For additional questions and troubleshooting, you can contact Katy directly through Github or [email](mailto:kewaechter@gmail.com).  
+For additional questions and troubleshooting, you can contact Katy directly through Github or <mailto:kewaechter@gmail.com>.  
