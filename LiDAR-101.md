@@ -13,6 +13,7 @@ _**Li**ght **D**etection **a**nd **R**anging_ is an _active remote sensing syste
     - A benefit of using data products from documented sources, like the USGS 3DEP Program, is that work has already been done to classify and verify ground points.  
         - [Check the base specifications!](https://www.usgs.gov/core-science-systems/ngp/ss/lidar-base-specification-online)   
 - High density LiDAR can have upwards of 8 points per meter, which yields a horizontal resolution of 30 cm or less and vertical resolution of 20 cm or less. The complex the surfaces that reflect the LiDAR pulses, the more the energy scatters and is lost.  
+- When processing LiDAR products, ensure that you have 3 discrete points per cell/unit.  
 
 ### LiDAR isn't just airborne! Terrestrial LiDAR is an efficient method to scan and map [extant buildings](https://www.nationalgeographic.com/news/2015/06/150622-andrew-tallon-notre-dame-cathedral-laser-scan-art-history-medieval-gothic/), excavation units, and other objects.  
 - So why use LiDAR instead of cheaper technologies, like photogrammetry with optical imagery?  
