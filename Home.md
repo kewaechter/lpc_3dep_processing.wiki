@@ -5,9 +5,13 @@ Food for this workshop is sponsored by the [Indian Peaks Chapter of the Colorado
 - Scholarships for students (up to $1,000)   
 - Monthly lectures (in-person and recorded)  
 - Local fieldwork opportunities  
-- Volunteer labor  
+- Volunteer labor for PIs  
 - Networking with other public archaeology advocates and professional archaeologists   
-- Quarterly published journal, _Southwestern Lore_  
+- Quarterly published journal, _Southwestern Lore_   
+
+Find us on social media: [Facebook](https://www.facebook.com/IndianPeaksCAS/), [Twitter](https://twitter.com/IndianPeaksCAS), [Instagram](https://www.instagram.com/indianpeaksarchaeology/)    
+
+IPCAS is hosting the Colorado Archaeological Society annual conference on Sept. 25-26 at the Longmont Museum. We're looking for posters!  
 
 ### Before we start the group exercise, make sure you have the following installed:   
 - [Python 3.6 or 3.7 for your OS](https://www.python.org/downloads/)   
