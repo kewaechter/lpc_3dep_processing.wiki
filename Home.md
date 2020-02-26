@@ -2,7 +2,7 @@
 
 ### Obligatory PSA  
 Food for this workshop is sponsored by the [Indian Peaks Chapter of the Colorado Archaeological Society (IPCAS)](https://www.indianpeaksarchaeology.org/). We hope you'll consider checking out IPCAS. We offer: 
-- Scholarships for students (up to $1,000)   
+- [Scholarships for students (up to $1,000)](https://drive.google.com/file/d/0BxfyG1f-oaVZVVdvdFdLR0ZmNzBYekt3cDdQZnVzVm54TXp3/view?usp=sharing)   
 - Monthly lectures (in-person and recorded)  
 - Local fieldwork opportunities  
 - Volunteer labor for PIs  
