@@ -8,6 +8,7 @@ Food for this workshop is sponsored by the [Indian Peaks Chapter of the Colorado
 - Volunteer labor for PIs  
 - Networking with other public archaeology advocates and professional archaeologists   
 - Quarterly published journal, _Southwestern Lore_   
+- [PAAC Classes through CO Office of the State Archaeologist](https://www.historycolorado.org/paac-event-schedule)    
 
 Find us on social media: [Facebook](https://www.facebook.com/IndianPeaksCAS/), [Twitter](https://twitter.com/IndianPeaksCAS), [Instagram](https://www.instagram.com/indianpeaksarchaeology/)    
 
